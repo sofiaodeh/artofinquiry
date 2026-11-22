@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tess Smidt: The Freedom in a Constraint | The Art of Inquiry</title>
+<meta name="description" content="Episode 11 of The Art of Inquiry with physicist and MIT professor Tess Smidt, with links to the work discussed.">
+<meta property="og:title" content="Tess Smidt: The Freedom in a Constraint">
+<meta property="og:description" content="Episode 11 of The Art of Inquiry, with links to the works discussed.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --cream: #ede8df;
+    --warm-white: #f2ede6;
+    --terracotta: #9e3d1a;
+    --terracotta-light: #b84d28;
+    --gold: #7a6030;
+    --warm-gray: #52504c;
+    --dark: #1a1612;
+    --mid: #38322e;
+    --border: #cec5b8;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--warm-white);
+    color: var(--dark);
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  a:focus-visible { outline: 2px solid var(--terracotta); outline-offset: 3px; }
+  img { display: block; max-width: 100%; }
+
+  /* NAV (same as main site) */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(242, 237, 230, 0.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    padding: 1rem 2rem;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .nav-logo { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--dark); text-decoration: none; letter-spacing: 0.03em; }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a { text-decoration: none; color: var(--warm-gray); font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--terracotta); }
+
+  .btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.75rem 1.75rem; border-radius: 2px; font-size: 0.85rem; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; transition: all 0.2s; font-weight: 500; border: none; font-family: 'Inter', sans-serif; }
+  .btn-primary { background: var(--terracotta); color: var(--warm-white); }
+  .btn-primary:hover { background: var(--terracotta-light); }
+  .btn-outline { background: transparent; color: var(--dark); border: 1px solid var(--border); }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+
+  section { padding: 5rem 0; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 2rem; }
+  .section-label { font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--terracotta); font-weight: 500; margin-bottom: 1rem; }
+  .section-title { font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3vw, 2.5rem); color: var(--dark); line-height: 1.2; margin-bottom: 1.5rem; }
+  .section-text { font-size: 0.95rem; line-height: 1.85; color: var(--warm-gray); max-width: 62ch; }
+
+  /* EPISODE HEADER */
+  .episode-hero { background: var(--cream); padding: 9rem 0 5rem; }
+  .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 4rem; align-items: start; }
+  .hero-grid.no-photo { grid-template-columns: 1fr; }
+  .back-link { display: inline-block; font-size: 0.8rem; color: var(--warm-gray); text-decoration: none; margin-bottom: 2.5rem; transition: color 0.2s; }
+  .back-link:hover { color: var(--terracotta); }
+  .episode-number { font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.75rem; }
+  .episode-title { font-family: 'Playfair Display', serif; font-size: clamp(2.2rem, 4.5vw, 3.6rem); line-height: 1.12; color: var(--dark); margin-bottom: 0.5rem; max-width: 18ch; }
+  .episode-subtitle { font-family: 'Playfair Display', serif; font-style: italic; font-size: clamp(1.2rem, 2.2vw, 1.6rem); color: var(--terracotta); margin-bottom: 2rem; }
+  .episode-intro { color: var(--warm-gray); font-size: 1rem; line-height: 1.85; max-width: 62ch; margin-bottom: 1.25rem; }
+  .episode-intro a, .work-desc a, .section-text a { color: var(--terracotta); text-decoration: none; border-bottom: 1px solid var(--border); transition: color 0.2s, border-color 0.2s; }
+  .episode-intro a:hover, .work-desc a:hover, .section-text a:hover { color: var(--gold); border-bottom-color: var(--gold); }
+  .episode-meta { font-size: 0.8rem; color: var(--warm-gray); margin: 1.5rem 0 2rem; }
+  .episode-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .photo-credit { font-size: 0.72rem; color: var(--warm-gray); margin-top: 0.6rem; }
+
+  /* WORKS */
+  .works-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 1.5px; background: var(--border); border: 1.5px solid var(--border); margin-top: 3rem; }
+  .work { background: var(--warm-white); padding: 2rem; }
+  .work-image { margin: -2rem -2rem 1.5rem; }
+  .work-image img { width: 100%; height: auto; background: var(--dark); }
+  .work-video { margin: -2rem -2rem 1.5rem; position: relative; aspect-ratio: 16 / 9; background: #000; }
+  .work-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .work-links { list-style: none; display: flex; flex-direction: column; gap: 0.55rem; }
+  .work-links a { font-size: 0.88rem; color: var(--terracotta); text-decoration: none; border-bottom: 1px solid transparent; transition: color 0.2s, border-color 0.2s; }
+  .work-links a:hover { color: var(--gold); border-bottom-color: var(--gold); }
+  .link-kind { font-size: 0.72rem; color: var(--warm-gray); margin-left: 0.4rem; }
+  .work-title { font-family: 'Playfair Display', serif; font-size: 1.2rem; color: var(--dark); line-height: 1.3; margin-bottom: 0.5rem; }
+  .work-desc { font-size: 0.88rem; color: var(--warm-gray); line-height: 1.75; margin-bottom: 1.25rem; }
+
+  /* TEACHING */
+  .teaching { background: var(--dark); color: var(--cream); }
+  .teaching .section-label { color: var(--gold); }
+  .teaching .section-title { color: var(--cream); }
+  .teaching-text { font-size: 0.95rem; line-height: 1.9; color: #b8ada4; max-width: 62ch; margin-bottom: 1.25rem; }
+
+  /* LISTEN + FOOTER (same as main site) */
+  .listen { border-top: 1px solid var(--border); background: var(--cream); padding: 3rem 0; }
+  .listen-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; }
+  .listen-label { font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--warm-gray); }
+  .listen-links { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .listen-link { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.6rem 1.2rem; border: 1px solid var(--border); border-radius: 2px; text-decoration: none; font-size: 0.82rem; color: var(--dark); transition: all 0.2s; background: var(--warm-white); }
+  .listen-link:hover { border-color: var(--terracotta); color: var(--terracotta); }
+
+  footer { background: var(--dark); color: #6a5e58; padding: 2.5rem 2rem; text-align: center; font-size: 0.8rem; letter-spacing: 0.04em; }
+  footer a { color: var(--gold); text-decoration: none; }
+  footer a:hover { color: var(--terracotta-light); }
+
+  @media (max-width: 768px) {
+    nav { padding: 1rem 1.5rem; }
+    .nav-links { gap: 1.2rem; }
+    .container { padding: 0 1.5rem; }
+    section { padding: 3.5rem 0; }
+    .episode-hero { padding: 7rem 0 3.5rem; }
+    .hero-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .works-grid { grid-template-columns: 1fr; }
+    .listen-inner { flex-direction: column; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="index.html">The Art of Inquiry</a>
+  <ul class="nav-links">
+    <li><a href="index.html#episodes">Episodes</a></li>
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="index.html#suggest">Suggest</a></li>
+    <li><a href="https://open.spotify.com/show/7vNbyoHH3YWxI9D1fchToJ" target="_blank">Listen</a></li>
+  </ul>
+</nav>
+
+<!-- EPISODE HEADER -->
+<section class="episode-hero">
+  <div class="container">
+    <a class="back-link" href="index.html#episodes">&#8592; All episodes</a>
+    <div class="hero-grid no-photo">
+      <div>
+        
+        <p class="episode-number">Episode 11</p>
+        <h1 class="episode-title">Tess Smidt</h1>
+        <p class="episode-subtitle">The Freedom in a Constraint</p>
+
+        <p class="episode-intro">Tess Smidt knew in middle school that she wanted to study physics, after watching Star Trek: The Next Generation and wondering what all the technobabble meant. She grew up in a house that was always under construction, studied physics at MIT with a minor in architecture, and earned her PhD in physics at UC Berkeley. She is now an associate professor in MIT&rsquo;s Department of Electrical Engineering and Computer Science, where she leads the Atomic Architects research group. Outside the lab, she is a pole dancer and circus artist.</p>
+        <p class="episode-intro">We talk about cosmic ray chandeliers, a desk shaped like a lasagna noodle, and neural networks that are required to obey the symmetries of physics. Tess explains why a limit on a tool so often opens up something you never meant to explore, why physics will not be solved by AI alone, and how the way we write something down shapes the questions we can ask about it.</p>
+
+        <!-- TODO: confirm the duration -->
+        <p class="episode-meta">&#9679; 57 min</p>
+        <div class="episode-actions">
+          <!-- TODO: replace # with the Spotify episode link -->
+          <a href="#" target="_blank" class="btn btn-primary">&#9654; Listen on Spotify</a>
+          <a href="#works" class="btn btn-outline">From the conversation</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FROM THE CONVERSATION -->
+<section id="works">
+  <div class="container">
+    <p class="section-label">From the conversation</p>
+    <h2 class="section-title">The work we<br>talked about</h2>
+
+    <div class="works-grid">
+
+      <div class="work">
+        <!-- Optional: save a photo of the chandeliers from Tess's page as chandeliers.jpg -->
+        <figure class="work-image"><img src="chandeliers.jpg" alt="The Cosmic Ray Chandeliers at MIT" loading="lazy"></figure>
+        <h3 class="work-title">Cosmic Ray Chandeliers</h3>
+        <p class="work-desc">A science-art installation on the fifth floor between MIT&rsquo;s buildings 16 and 26 that lights up when muons from cosmic ray showers pass through it. Scintillator paddles inside the clear boxes detect each muon, and the signal lights one of sixteen rods. The length of each rod matches the probability of a muon arriving at that angle. Tess built the chandeliers as an undergraduate with Michael Stunes, Christy Swartz, and Nathaniel Thomas, with support from the MIT Council for the Arts and the Laboratory for Nuclear Science.</p>
+        <ul class="work-links">
+          <li><a href="https://blondegeek.github.io/cosmicray/" target="_blank">Cosmic Ray Chandeliers</a><span class="link-kind">project page</span></li>
+        </ul>
+      </div>
+
+      <div class="work">
+        <figure class="work-image"><img src="https://d4c5gb8slvq7w.cloudfront.net/eyJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjcwMCwiaGVpZ2h0Ijo5MzR9fSwiYnVja2V0IjoiZmluZXdvb2R3b3JraW5nLnMzLnRhdW50b25jbG91ZC5jb20iLCJrZXkiOiJhcHBcL3VwbG9hZHNcLzIwMjJcLzExXC8wNjEyMDU1MFwvMjg2MDc4XzE2Njc3NTM0NTlfVGVzc1NtaWR0X01JVF9Ib2JieV9TaG9wX2Rlc2tfMV9vZl82LXNjYWxlZC1tYWluLmpwZWcifQ==" alt="Tess Smidt's lasagna noodle desk in maple" loading="lazy"></figure>
+        <h3 class="work-title">Lasagna Noodle Desk</h3>
+        <p class="work-desc">Tess&rsquo;s first project after joining the MIT faculty, made at the MIT Hobby Shop from reclaimed maple from the school&rsquo;s basketball court. The desktop attaches to the wall, then curves through hairpin turns down to the floor. She shaped the curves with a lathe and a CNC router and spent about a month scraping and sanding them by hand, with help from Hobby Shop staff Coby Unger and Hayami Arakawa. Her post about it won the grand prize in Instructables&rsquo; First Time Author contest.</p>
+        <ul class="work-links">
+          <li><a href="https://www.instructables.com/Lasagna-Noodle-Desk-Made-of-Maple/" target="_blank">Lasagna Noodle Desk Made of Maple</a><span class="link-kind">Instructables</span></li>
+          <li><a href="https://www.finewoodworking.com/readerproject/2022/11/07/lasagna-noodle-desk-made-of-maple" target="_blank">Reader project</a><span class="link-kind">Fine Woodworking</span></li>
+        </ul>
+      </div>
+
+      <div class="work">
+        <h3 class="work-title">Tensor Field Networks and e3nn</h3>
+        <p class="work-desc">Neural networks built so that they cannot break the symmetries of 3D space: rotate a molecule, and the network&rsquo;s predictions rotate with it, without the network ever having to learn that rule. Tess developed Tensor Field Networks during a year on Google&rsquo;s Accelerated Science Team, and later built the e3nn library with Mario Geiger so other researchers could prototype these networks quickly. In the episode she describes the moment one of these networks returned little cup shapes instead of tetrahedra, because the question it was asked had more than one right answer.</p>
+        <ul class="work-links">
+          <li><a href="https://arxiv.org/abs/1802.08219" target="_blank">Tensor field networks (2018)</a><span class="link-kind">arXiv</span></li>
+          <li><a href="https://arxiv.org/abs/2207.09453" target="_blank">e3nn: Euclidean Neural Networks</a><span class="link-kind">arXiv</span></li>
+          <li><a href="https://github.com/e3nn/e3nn" target="_blank">e3nn code</a><span class="link-kind">GitHub</span></li>
+        </ul>
+      </div>
+
+      <div class="work">
+        <h3 class="work-title">Physics Is Different</h3>
+        <p class="work-desc">Tess&rsquo;s essay in the Winter/Spring 2026 issue of D&aelig;dalus, the journal of the American Academy of Arts &amp; Sciences. It argues that physics will not be &ldquo;solved&rdquo; by AI, because physics is as much a social process as a technical problem, spanning experiments, instruments, international collaborations, and the shared work of interpretation. AI can still become an essential part of a physicist&rsquo;s toolkit.</p>
+        <ul class="work-links">
+          <li><a href="https://www.amacad.org/publication/daedalus/physics-different-context-culture-craft-in-effective-ai-physics" target="_blank">Physics Is Different: Context, Culture &amp; Craft in Effective AI for Physics</a><span class="link-kind">D&aelig;dalus</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TEACHING -->
+<section class="teaching" id="practice">
+  <div class="container">
+    <p class="section-label">On the pole and in the circus</p>
+    <h2 class="section-title">What the data<br>leaves out</h2>
+    <p class="teaching-text">For Tess, a pole, straps, or a trapeze works like the symmetry built into her networks: a fundamental limit that opens up ways of moving you would never have found otherwise.</p>
+    <p class="teaching-text">Pole also shows her how much information never gets written down. Dancers name the poses, but the transitions between them are learned by watching and doing. Pose estimation software reduces a body to a skeleton, yet the same skeletal position can come from very different muscle engagement, and that engagement decides which move can come next. It is one reason she asks what we miss when we only study what is easy to record.</p>
+  </div>
+</section>
+
+<!-- LISTEN ON -->
+<div class="listen">
+  <div class="container">
+    <div class="listen-inner">
+      <p class="listen-label">Available on</p>
+      <div class="listen-links">
+        <a href="https://open.spotify.com/show/7vNbyoHH3YWxI9D1fchToJ" target="_blank" class="listen-link">&#9654; Spotify</a>
+        <a href="https://podcasts.apple.com/us/podcast/art-of-inquiry/id1896270647" target="_blank" class="listen-link">&#9835; Apple Podcasts</a>
+        <a href="https://music.amazon.com/podcasts/35a56baf-caa5-43d5-81f4-04f6d8f62e6d/art-of-inquiry" target="_blank" class="listen-link">&#9675; Amazon Music</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>&#169; 2026 The Art of Inquiry &nbsp;&#183;&nbsp; Northeastern University &nbsp;&#183;&nbsp; <a href="mailto:hello@artofinquiry.com">Get in touch</a></p>
+</footer>
+
+<script>
+  // A photo that fails to load is removed along with its empty frame.
+  document.querySelectorAll('.work-image img').forEach(function (img) {
+    img.addEventListener('error', function () {
+      var fig = img.closest('figure');
+      if (fig) fig.remove(); else img.remove();
+    });
+  });
+</script>
+</body>
+</html>
